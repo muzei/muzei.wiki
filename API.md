@@ -6,10 +6,8 @@ Muzei offers a simple API that allows you to build your own wallpaper source.
 
 The Muzei API is pretty easy to get started with:
 
-1. Add the API JAR (TODO:link) to your Android project. If you're using Gradle or Maven, the API JARs are in Maven Central. The coordinates are:
-
-  `com.google.android.apps.muzei:muzei-api:+`
-
+1. If you're using Gradle or Maven, simply add the following Maven coordinates as a dependency:
+   **`com.google.android.apps.muzei:muzei-api:+`**. Otherwise, simply add the [API JAR](https://github.com/romannurik/muzei/releases) (and optional Javadoc/sources JARs) to your Android project. 
 2. Create a new service that extends either the [`MuzeiArtSource`](http://api.muzei.co/reference/com/google/android/apps/muzei/api/MuzeiArtSource.html) or [`RemoteMuzeiArtSource`](http://api.muzei.co/reference/com/google/android/apps/muzei/api/RemoteMuzeiArtSource.html) class.
 3. Add the corresponding `<service>` tag to your `AndroidManifest.xml` file and add the required `<intent-filter>` and `<meta-data>` elements.
 

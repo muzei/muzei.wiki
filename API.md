@@ -1,3 +1,5 @@
+This page: **[api.muzei.co](http://api.muzei.co)**
+
 Muzei offers a simple API that allows you to build your own wallpaper source.
 
 ### Getting Started

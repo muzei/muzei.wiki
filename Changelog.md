@@ -9,7 +9,7 @@ December 10, 2014 | [tag](https://github.com/romannurik/muzei/commits/v2.0)
 - Better support for new art notifications on Android Wear
 - A full-screen artwork detail view on Android Wear
 - A much-needed dose of bug fixes
-- Developers: A [new API](api.muzei.co) for reading the current wallpaper
+- Developers: A [new API](http://api.muzei.co) for reading the current wallpaper
 
 ### Version 1.0.1
 February 13, 2014 | [tag](https://github.com/romannurik/muzei/commits/v1.0.1)

@@ -1,3 +1,16 @@
+### Version 2.0
+December 10, 2014 | [tag](https://github.com/romannurik/muzei/commits/v2.0)
+Version 2.0:
+- Saturation slider in advanced settings
+- Option to remove effects on the lock screen
+- An updated look and feel for Android 5.0
+- Improved panning behavior for wide artworks
+- A watch face for Android Wear
+- Better support for new art notifications on Android Wear
+- A full-screen artwork detail view on Android Wear
+- A much-needed dose of bug fixes
+- Developers: A [new API](api.muzei.co) for reading the current wallpaper
+
 ### Version 1.0.1
 February 13, 2014 | [tag](https://github.com/romannurik/muzei/commits/v1.0.1)
 - Featured Art bug fix

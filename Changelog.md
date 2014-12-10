@@ -1,6 +1,6 @@
 ### Version 2.0
 December 10, 2014 | [tag](https://github.com/romannurik/muzei/commits/v2.0)
-Version 2.0:
+
 - Saturation slider in advanced settings
 - Option to remove effects on the lock screen
 - An updated look and feel for Android 5.0

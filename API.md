@@ -50,11 +50,11 @@ The full API reference for both API surfaces is available [here](http://api.muze
 
 ### Changelog
 
-API 2.0: December 10, 2014*
+*API 2.0: December 10, 2014*
 
   - Added contract API.
   - A number of stability improvements to the art source API.
 
-API 1.0: February 12, 2014*
+*API 1.0: February 12, 2014*
 
   - Initial API release.

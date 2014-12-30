@@ -1,3 +1,8 @@
+### Version 2.0.2
+December 30, 2014 | [tag](https://github.com/romannurik/muzei/commits/v2.0.2)
+
+- Fixed a RenderScript support library crash affecting certain devices ([issue #126](https://github.com/romannurik/muzei/issues/126))
+
 ### Version 2.0.1
 December 29, 2014 | [tag](https://github.com/romannurik/muzei/commits/v2.0.1)
 

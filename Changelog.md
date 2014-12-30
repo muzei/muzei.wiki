@@ -1,3 +1,15 @@
+### Version 2.0.1
+December 29, 2014 | [tag](https://github.com/romannurik/muzei/commits/v2.0.1)
+
+- Improved first-run experience for Android Wear watch face
+- Better support for external apps when using My Photos
+- 'Reset sliders' option in advanced settings
+- Fixed a transition glitch when viewing artwork details on Samsung devices
+- More consistent rendering across devices
+- Performance improvements when not using Android Wear
+- Stability improvements and crash fixes
+- Bug fix with Muzei appearing twice in Overview on Android 5.0
+
 ### Version 2.0
 December 10, 2014 | [tag](https://github.com/romannurik/muzei/commits/v2.0)
 

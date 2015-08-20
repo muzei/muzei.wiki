@@ -1,3 +1,9 @@
+### Version 2.1
+August 20, 2015 | [tag](https://github.com/romannurik/muzei/commits/v2.1)
+
+- Added date to the Android Wear watch face
+- Toggle watch face blur on tap ([requires Android Wear 1.3](http://android-developers.blogspot.com/2015/08/interactive-watch-faces-with-latest.html))
+
 ### Version 2.0.2
 December 30, 2014 | [tag](https://github.com/romannurik/muzei/commits/v2.0.2)
 

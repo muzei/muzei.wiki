@@ -2,7 +2,7 @@
 November 12, 2015 | [tag](https://github.com/romannurik/muzei/commits/v2.1.1)
 
 - Fixed a crash related to images of very, very specific sizes.
-- Added the ability to select multiple photos from Google Photos and other providers. [thanks Pavol!](https://github.com/romannurik/muzei/pull/180)
+- Added the ability to select multiple photos from Google Photos and other providers. [thanks Pavol](https://github.com/romannurik/muzei/pull/180)!
 
 ### Version 2.1
 August 20, 2015 | [tag](https://github.com/romannurik/muzei/commits/v2.1)

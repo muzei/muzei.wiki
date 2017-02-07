@@ -1,3 +1,14 @@
+### Version 2.3
+February 6, 2017 | [tag](https://github.com/romannurik/muzei/commits/v2.3)
+
+- Switch to Android 6.0+ runtime permissions
+- Improved reliability and memory usage (consider turning off background optimizations on your art source if you continue to have issues)
+- Gallery extension supports adding entire folders on Android 5.0+
+- 'Next Artwork' Quick Settings tile
+- Direct boot support
+- 'Artwork info' app shortcut on Android 7.1+
+- New Muzei DocumentsProvider for selecting past artwork
+
 ### Version 2.1.1
 November 12, 2015 | [tag](https://github.com/romannurik/muzei/commits/v2.1.1)
 

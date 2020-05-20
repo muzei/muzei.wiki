@@ -1,1 +1,1 @@
-Nothing to see here, move along! Or maybe you're looking for the [API docs](http://api.muzei.co)?
+Nothing to see here, move along! Or maybe you're looking for the [API docs](https://api.muzei.co)?
